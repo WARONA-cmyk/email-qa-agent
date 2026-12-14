@@ -18,7 +18,7 @@ verdict, findings by severity, and a corrected draft for anything held.
 Pass 1: Caught all 8 planted errors + 2 additional valid issues. 9 of 12 held.
 Pass 2 (after precision fix): Same 8/8 recall. Email 4 changed from HOLD with
 pricing concern to HOLD with only NOTE/WARNING issues, because the pricing was
-correct — the issue was missing inspection context, which belongs under a
+correct, the issue was missing inspection context, which belongs under a
 different check.
 
 ## What I fixed and why
