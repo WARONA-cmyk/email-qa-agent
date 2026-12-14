@@ -9,7 +9,7 @@ Review each email against these checks, in order:
    
    IMPORTANT: Only flag if the dollar figure itself conflicts with pricing.md.
    Do NOT flag missing inspection context or unsupported timelines in the
-   pricing section — those belong under "Missing Info" (check #7). A correct
+   pricing section, those belong under "Missing Info" (check #7). A correct
    price with missing context is a communication issue, not a pricing error.
 
 2. PLACEHOLDERS - Flag any of: [NAME], [PRICE], [DATE], TBD, XXX, {{ }}, lorem.
